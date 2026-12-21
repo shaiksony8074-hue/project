@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DOM EVENTS</h1>
+    <button id="btn">click me</button>
+    <script>
+       
+    
+        let btn=document.getElementById("btn")
+       
+        btn.addEventListener("click",function(){
+            alert("hello from js")
+
+
+        })
+        let btn=document.getElementById("btn")
+       
+        btn.addEventListener("dblclick",function(){
+            alert("hello from js")
+
+
+        })
+        let btn=document.getElementById("btn")
+       
+        btn.addEventListener("keyup",function(){
+            alert("hello from js")
+
+
+        })
+        let btn=document.getElementById("btn")
+       
+        btn.addEventListener("keydown",function(){
+            alert("hello from js")
+
+
+        })
+        let btn=document.getElementById("btn")
+       
+        btn.addEventListener("mouseover",function(){
+            alert("hello from js")
+
+
+        })
+        let btn=document.getElementById("btn")
+       
+        btn.addEventListener("mouseout,function(){
+            alert("hello from js")
+
+
+        })
+
+
+
+
+
+
+
+       
+
+    
+    </script>
+</body>
+</html>
